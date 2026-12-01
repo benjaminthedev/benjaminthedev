@@ -40,7 +40,7 @@ Senior full-stack developer for UK fintech and construction products, working in
 
 ## Recent work
 
-Recent client work is in private repositories. The roles, dates, and results are on [benjaminthe.dev](https://benjaminthe.dev), in the same words as the CV.
+Recent client work is in private repositories. The roles, dates, and results are on [benjaminthe.dev](https://benjaminthe.dev).
 
 ## Public work
 
