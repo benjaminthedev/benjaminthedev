@@ -432,7 +432,7 @@ export default function App() {
           <div className="flex flex-wrap items-end justify-between gap-6 mb-12 md:mb-16">
             <div>
               <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-                § 01 — Experience
+                01 — Experience
               </div>
               <h2 className="font-serif text-[42px] md:text-[68px] leading-[0.9] tracking-[-0.03em] max-w-[700px]">
                 Where I've
@@ -549,7 +549,7 @@ export default function App() {
       <section id="skills" className="mx-auto max-w-[1400px] px-5 md:px-10 py-20 md:py-28">
         <Reveal>
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-            § 02 — Skills
+            02 — Skills
           </div>
           <h2 className="font-serif text-[42px] md:text-[68px] leading-[0.9] tracking-[-0.03em] mb-12 md:mb-16">
             Full-stack toolkit.
@@ -585,7 +585,7 @@ export default function App() {
           <Reveal className="col-span-12 md:col-span-5">
             <div className="md:sticky md:top-[96px]">
               <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-                § 03 — About
+                03 — About
               </div>
               <h2 className="font-serif text-[42px] md:text-[56px] leading-[0.95] tracking-[-0.02em]">
                 A human,
@@ -670,7 +670,7 @@ export default function App() {
         <div className="mx-auto max-w-[1400px] px-5 md:px-10 py-20 md:py-28">
           <Reveal>
             <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-70 mb-5">
-              § 04 — Contact
+              04 — Contact
             </div>
             <h2 className="font-serif text-[48px] md:text-[96px] lg:text-[120px] leading-[0.88] tracking-[-0.035em]">
               Let's build
