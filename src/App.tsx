@@ -378,9 +378,15 @@ export default function App() {
                 <div className="lg:sticky lg:top-[96px] rounded-[28px] bg-[#15120E] text-[#F5F1EA] p-7 md:p-8">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[10px] uppercase tracking-[0.2em] opacity-55">At a glance</span>
-                    <div className="w-8 h-8 rounded-full bg-[#FF4D12] text-white grid place-items-center font-serif italic text-[16px]">
-                      B
-                    </div>
+                    <img
+                      src="/headshot.jpg"
+                      alt=""
+                      width={32}
+                      height={32}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-8 h-8 rounded-full object-cover ring-2 ring-[#FF4D12]"
+                    />
                   </div>
                   <div className="mt-6 grid grid-cols-2 gap-5">
                     {METRICS.map((m) => (
@@ -592,8 +598,16 @@ export default function App() {
                 <br />
                 <span className="italic text-[#FF4D12]">not a resume.</span>
               </h2>
-              <div className="mt-8 rounded-[28px] bg-[#FF4D12] text-white aspect-square max-w-[320px] grid place-items-center">
-                <div className="font-serif text-[160px] italic leading-none">B</div>
+              <div className="mt-8 rounded-[28px] bg-[#FF4D12] text-white aspect-square max-w-[320px] p-1.5">
+                <img
+                  src="/headshot.jpg"
+                  alt="Benjamin Dordoigne, senior full-stack developer"
+                  width={400}
+                  height={400}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover rounded-[22px]"
+                />
               </div>
             </div>
           </Reveal>
