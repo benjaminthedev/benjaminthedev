@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://benjamin-the-dev-porfolio1.vercel.app/sitemap.xml
+Sitemap: https://www.benjaminthe.dev/sitemap.xml
