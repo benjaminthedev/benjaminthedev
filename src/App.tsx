@@ -13,13 +13,14 @@ const PROFILE = {
   github: "https://github.com/benjaminthedev",
   linkedin: "https://www.linkedin.com/in/benjamin-dordoigne/",
   location: "Warwickshire · London · Remote",
-  status: "Senior full-stack developer · London / UK",
+  status: "Available for contract · Senior full-stack developer · UK / Remote",
   tagline: "Senior full-stack developer.",
-  sub: "Senior full-stack developer for UK fintech and construction products. Next.js, TypeScript, React, Python, Laravel, and Nuxt — from real-time investment-bank workflows to builder portals and document extraction a person checks before it is saved.",
+  sub: "Senior full-stack developer with 15+ years shipping production web apps — real-time data platforms, portals, and high-traffic products for teams across fintech, construction, media, and publishing. Next.js, TypeScript, React, Python, Laravel, and Nuxt.",
+  cv: "/Benjamin-Dordoigne-CV.pdf",
 };
 
 const METRICS = [
-  { value: "15", unit: "yrs", label: "shipping production" },
+  { value: "15+", unit: "yrs", label: "shipping production" },
   { value: "300+", unit: "", label: "sites & apps built" },
 ];
 
@@ -150,36 +151,6 @@ const EDUCATION = {
   years: "2005 — 2009",
 };
 
-const SERVICES = [
-  {
-    n: "01",
-    title: "Full-stack product",
-    who: "Fintech & construction teams",
-    what: "Embedded senior delivery across Next.js, TypeScript, Laravel, and Python. Portals, workflows, and the APIs behind them.",
-  },
-  {
-    n: "02",
-    title: "Performance Rescue",
-    who: "Sites that need to be fast",
-    what: "Lighthouse audits, Core Web Vitals, Next.js rebuilds. I've taken sites from failing to 90+ — multiple times.",
-  },
-  {
-    n: "03",
-    title: "React Native Delivery",
-    who: "Teams needing mobile",
-    what: "Native apps shipped to company fleets and production users. Alerts, approvals, internal tools that people actually use.",
-  },
-];
-
-const HIGHLIGHTS = [
-  { k: "40%", l: "faster data processing · tier-1 bank" },
-  { k: "90%", l: "less deployment time · CI/CD" },
-  { k: "3×", l: "feature delivery speed" },
-  { k: "50k+", l: "SWIFT messages / day · 99.9%" },
-  { k: "+45", l: "Lighthouse points · M&C Saatchi" },
-  { k: "77%", l: "faster page loads · Board Agenda" },
-];
-
 /* ────────────────────────────────────────────────────────── */
 /*  UI                                                        */
 /* ────────────────────────────────────────────────────────── */
@@ -295,7 +266,6 @@ export default function App() {
           <nav className="hidden md:flex items-center gap-7 text-[13px]">
             {[
               ["Work", "#work"],
-              ["Impact", "#impact"],
               ["Skills", "#skills"],
               ["About", "#about"],
               ["Contact", "#contact"],
@@ -336,7 +306,6 @@ export default function App() {
           <div className="md:hidden border-t border-black/10 px-5 py-5 flex flex-col gap-4 text-[15px] bg-[#F5F1EA]">
             {[
               ["Work", "#work"],
-              ["Impact", "#impact"],
               ["Skills", "#skills"],
               ["About", "#about"],
               ["Contact", "#contact"],
@@ -391,7 +360,14 @@ export default function App() {
                     href="#work"
                     className="h-12 px-6 rounded-full bg-[#15120E] text-[#F5F1EA] text-[14px] font-medium hover:bg-[#FF4D12] transition flex items-center gap-2"
                   >
-                    See the work <span className="opacity-50">↓</span>
+                    Where I've Worked <span className="opacity-50">↓</span>
+                  </a>
+                  <a
+                    href={PROFILE.cv}
+                    download
+                    className="h-12 px-6 rounded-full border border-black/20 bg-white/50 text-[14px] font-medium hover:border-[#FF4D12] hover:text-[#FF4D12] transition flex items-center gap-2"
+                  >
+                    Download CV <span className="opacity-50">↓</span>
                   </a>
                 </div>
               </Reveal>
@@ -450,45 +426,22 @@ export default function App() {
         <Marquee />
       </section>
 
-      {/* ── IMPACT STRIP ── */}
-      <section id="impact" className="border-b border-black/10">
-        <div className="mx-auto max-w-[1400px] px-5 md:px-10 py-14 md:py-20">
-          <Reveal>
-            <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-8">
-              § 01 — Proof in numbers
-            </div>
-          </Reveal>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 md:gap-4">
-            {HIGHLIGHTS.map((h, i) => (
-              <Reveal key={h.l} delay={i * 50}>
-                <div className="rounded-2xl border border-black/10 bg-white/70 p-5 h-full hover:border-[#FF4D12]/40 transition">
-                  <div className="font-serif text-[36px] md:text-[40px] leading-none text-[#FF4D12]">{h.k}</div>
-                  <div className="font-mono text-[10px] uppercase tracking-[0.12em] opacity-60 mt-3 leading-snug">
-                    {h.l}
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ── WORK ── */}
       <section id="work" className="mx-auto max-w-[1400px] px-5 md:px-10 py-20 md:py-28">
         <Reveal>
           <div className="flex flex-wrap items-end justify-between gap-6 mb-12 md:mb-16">
             <div>
               <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-                § 02 — Experience
+                § 01 — Experience
               </div>
               <h2 className="font-serif text-[42px] md:text-[68px] leading-[0.9] tracking-[-0.03em] max-w-[700px]">
                 Where I've
                 <br />
-                <span className="italic text-[#FF4D12]">shipped.</span>
+                <span className="italic text-[#FF4D12]">worked.</span>
               </h2>
             </div>
             <p className="font-mono text-[11px] opacity-50 max-w-[240px] leading-relaxed">
-              Contract work across UK fintech and construction — builder portals, adviser platforms, and real-time bank workflows.
+              Contract work across fintech, construction, media, and publishing — portals, adviser platforms, real-time data systems, and high-traffic campaigns.
             </p>
           </div>
         </Reveal>
@@ -592,54 +545,11 @@ export default function App() {
         </div>
       </section>
 
-      {/* ── SERVICES ── */}
-      <section className="bg-[#15120E] text-[#F5F1EA] py-20 md:py-28">
-        <div className="mx-auto max-w-[1400px] px-5 md:px-10">
-          <Reveal>
-            <div className="flex flex-wrap items-end justify-between gap-6 mb-12 md:mb-16">
-              <div>
-                <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-                  § 03 — How I can help
-                </div>
-                <h2 className="font-serif text-[42px] md:text-[68px] leading-[0.9] tracking-[-0.03em]">
-                  Three ways to
-                  <br />
-                  <span className="italic text-[#FF4D12]">work together.</span>
-                </h2>
-              </div>
-            </div>
-          </Reveal>
-
-          <div className="grid md:grid-cols-3 gap-4 md:gap-5">
-            {SERVICES.map((s, i) => (
-              <Reveal key={s.n} delay={i * 70}>
-                <div className="group h-full rounded-[24px] border border-white/10 p-7 md:p-8 bg-white/[0.02] hover:bg-[#FF4D12] hover:border-[#FF4D12] transition-colors duration-400">
-                  <div className="font-mono text-[11px] opacity-55 group-hover:text-white/80">{s.n}</div>
-                  <h3 className="font-serif text-[32px] md:text-[36px] leading-[0.95] tracking-[-0.02em] mt-6">
-                    {s.title}
-                  </h3>
-                  <div className="font-mono text-[10px] uppercase tracking-wider opacity-60 mt-3 group-hover:text-white/80">
-                    For: {s.who}
-                  </div>
-                  <p className="mt-5 text-[14px] leading-[1.6] opacity-80 group-hover:text-white">{s.what}</p>
-                  <a
-                    href={`mailto:${PROFILE.email}?subject=Interested in ${s.title}`}
-                    className="mt-8 inline-flex items-center gap-2 text-[13px] font-medium"
-                  >
-                    Discuss this <span className="transition-transform group-hover:translate-x-1">→</span>
-                  </a>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ── SKILLS ── */}
       <section id="skills" className="mx-auto max-w-[1400px] px-5 md:px-10 py-20 md:py-28">
         <Reveal>
           <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-            § 04 — Skills
+            § 02 — Skills
           </div>
           <h2 className="font-serif text-[42px] md:text-[68px] leading-[0.9] tracking-[-0.03em] mb-12 md:mb-16">
             Full-stack toolkit.
@@ -675,7 +585,7 @@ export default function App() {
           <Reveal className="col-span-12 md:col-span-5">
             <div className="md:sticky md:top-[96px]">
               <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-55 mb-4">
-                § 05 — About
+                § 03 — About
               </div>
               <h2 className="font-serif text-[42px] md:text-[56px] leading-[0.95] tracking-[-0.02em]">
                 A human,
@@ -691,9 +601,9 @@ export default function App() {
           <div className="col-span-12 md:col-span-7 space-y-5 text-[16px] md:text-[17px] leading-[1.7]">
             <Reveal>
               <p>
-                I'm Benjamin — a senior full-stack developer for UK fintech and construction products,
-                with 15 years of hands-on web development. I work in Next.js, TypeScript, React, Python,
-                Laravel, and Nuxt.
+                I'm Benjamin — a senior full-stack developer with 15+ years of hands-on web development.
+                I've shipped production apps across fintech, construction, media, and publishing, working
+                in Next.js, TypeScript, React, Python, Laravel, and Nuxt.
               </p>
             </Reveal>
             <Reveal delay={60}>
@@ -741,7 +651,7 @@ export default function App() {
                 {[
                   ["Based", "Warwickshire, UK"],
                   ["Works", "Remote / London"],
-                  ["Focus", "Next / Laravel / Python"],
+                  ["Focus", "React, TypeScript, Next"],
                   ["Since", "2009"],
                 ].map(([k, v]) => (
                   <div key={k}>
@@ -760,7 +670,7 @@ export default function App() {
         <div className="mx-auto max-w-[1400px] px-5 md:px-10 py-20 md:py-28">
           <Reveal>
             <div className="font-mono text-[11px] uppercase tracking-[0.25em] opacity-70 mb-5">
-              § 06 — Contact
+              § 04 — Contact
             </div>
             <h2 className="font-serif text-[48px] md:text-[96px] lg:text-[120px] leading-[0.88] tracking-[-0.035em]">
               Let's build
@@ -775,8 +685,8 @@ export default function App() {
             <div className="md:col-span-6">
               <Reveal>
                 <p className="text-[17px] md:text-[20px] leading-[1.5] max-w-[480px]">
-                  Looking for a senior full-stack developer who can own a product from estimate to invoice,
-                  or from fact-find to a client-ready report? Drop me a line — happy to talk.
+                  Looking for a senior developer who can own a product end to end — from database to deploy,
+                  or a whole platform from estimate to invoice? Drop me a line — happy to talk.
                 </p>
               </Reveal>
             </div>
